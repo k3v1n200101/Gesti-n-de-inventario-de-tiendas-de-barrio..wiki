@@ -1,0 +1,3 @@
+| Codigo | Descripcion                                                                                                | Usuario                        | Desarrollador              |
+|--------|------------------------------------------------------------------------------------------------------------|--------------------------------|----------------------------|
+| RQ01   | Organizar los elementos del inventario en orden alfabetico(A-Z) de tal manera que sea mas facil su lectura | Daniel Felipe Chaparro Villada | Kevin Jeffrey Rojas Angulo |
