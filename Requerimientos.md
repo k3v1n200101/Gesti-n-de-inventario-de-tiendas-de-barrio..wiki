@@ -4,7 +4,7 @@
 
 | Código | Descripción                                                              | Usuario                 | Desarrollador |
 |--------|--------------------------------------------------------------------------|-------------------------|---------------|
-| RQ02   | crear un nuevo elemento en el inventario para su posterior visualización | Administrador, Empleado |  Kevin Jeffrey Rojas Angulo   |
+| RQ02   | crear un nuevo elemento en el inventario para su posterior visualización agregando el nombre, tipo de alimento y la cantidad | Administrador, Empleado |  Kevin Jeffrey Rojas Angulo   |
 
 | Código | Descripción                                                                               | Usuario       | Desarrollador              |
 |--------|-------------------------------------------------------------------------------------------|---------------|----------------------------|
