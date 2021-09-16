@@ -1,5 +1,5 @@
 ## Objeto: 
-Programa que tenga los jugadores de una liga de futbol, con sus respectivos clubes, el programa debe tener todos los datos del jugador, también se debe reportar las salida de un jugador de un club con el tiempo que duro en el club, y se debe registrar el ingreso del jugador a un nuevo club 
+Programa para llevar el inventario de una tienda en donde se puedan realizar labores como crear elementos borrar elementos editarlos y actualizarlos, y de esta manera debe llevar un conteo en tiempo real de los artículos teniendo en cuenta las ventas y además de esto avisar cuando un producto se este acabando.
 
 | Requerimientos | Versión        |
 |----------------|----------------|
