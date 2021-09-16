@@ -42,3 +42,6 @@
 |--------|--------------------------------------------|---------------|----------------------------|
 | RQ11   | Guardar el inventario en una base de datos | Administrador | Kevin Jeffrey Rojas Angulo |
 
+| Código | Descripción                  | Usuario                | Desarrollador              |
+|--------|------------------------------|------------------------|----------------------------|
+| RQ12   | Pantalla para iniciar sesión | Administrador Usuarios | Kevin Jeffrey Rojas Angulo |
