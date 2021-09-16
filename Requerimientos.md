@@ -12,7 +12,7 @@
 
 | Código | Descripción                                                                                                                                         | Usuario                                                        | Desarrollador              |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|----------------------------|
-| RQ04   | Actualizar productos actualizar los elementos del inventario siendo cantidad el único valor modificable por un empleado es la cantidad de productos | Administrador(control completo) Empleado (Cantidad Inventario) | Kevin Jeffrey Rojas Angulo |
+| RQ04   | Actualizar productos del inventario siendo cantidad el único valor modificable por un empleado y nombre tipo y cantidad como administrador | Administrador(control completo) Empleado (Cantidad Inventario) | Kevin Jeffrey Rojas Angulo |
 
 | Código | Descripción                                                                          | Usuario                | Desarrollador              |
 |--------|--------------------------------------------------------------------------------------|------------------------|----------------------------|
@@ -20,7 +20,7 @@
 
 | Código | Descripción                                                       | Usuario                 | Desarrollador              |
 |--------|-------------------------------------------------------------------|-------------------------|----------------------------|
-| RQ06   | Mostrar los elementos del inventario mas vendidos en el trimestre | Administrador Empleado  | Kevin Jeffrey Rojas Angulo |
+| RQ06   | Mostrar los elementos del inventario mas vendidos en el trimestre por el que se le hayan descontado mas en el trimestre | Administrador Empleado  | Kevin Jeffrey Rojas Angulo |
 
 | Código | Descripción                                                                                                                                   | Usuario                 | Desarrollador              |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|----------------------------|
@@ -36,12 +36,20 @@
 
 | Código | Descripción                                      | Usuario       | Desarrollador              |
 |--------|--------------------------------------------------|---------------|----------------------------|
-| RQ10   | Crear un identificador propio para cada elemento | Administrador | Kevin Jeffrey Rojas Angulo |
+| RQ10   | Crear un identificador propio para cada elemento y de esta manera poder buscarlo | Administrador | Kevin Jeffrey Rojas Angulo |
 
 | Código | Descripción                                | Usuario       | Desarrollador              |
 |--------|--------------------------------------------|---------------|----------------------------|
-| RQ11   | Guardar el inventario en una base de datos | Administrador | Kevin Jeffrey Rojas Angulo |
+| RQ11   | Guardar el inventario en una base de datos SQL | Administrador | Kevin Jeffrey Rojas Angulo |
 
 | Código | Descripción                  | Usuario                | Desarrollador              |
 |--------|------------------------------|------------------------|----------------------------|
-| RQ12   | Pantalla para iniciar sesión | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
+| RQ12   | Pantalla para iniciar sesión solicitando Usuario y contraseña | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
+
+| Código | Descripción                  | Usuario                | Desarrollador              |
+|--------|------------------------------|------------------------|----------------------------|
+| RQ13   | Mostrar los elementos en el inventario de la tienda, identificador, nombre, tipo y cantidad | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
+
+| Código | Descripción                  | Usuario                | Desarrollador              |
+|--------|------------------------------|------------------------|----------------------------|
+| RQ14   | Contar con una barra de búsqueda en el cual yo pueda digitar el identificador y me muestre nombre, cantidad y tipo | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
