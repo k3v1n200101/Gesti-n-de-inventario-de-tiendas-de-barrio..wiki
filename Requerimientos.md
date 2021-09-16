@@ -44,4 +44,4 @@
 
 | Código | Descripción                  | Usuario                | Desarrollador              |
 |--------|------------------------------|------------------------|----------------------------|
-| RQ12   | Pantalla para iniciar sesión | Administrador Usuarios | Kevin Jeffrey Rojas Angulo |
+| RQ12   | Pantalla para iniciar sesión | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
