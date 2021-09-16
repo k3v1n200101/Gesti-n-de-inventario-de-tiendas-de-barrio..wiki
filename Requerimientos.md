@@ -12,7 +12,7 @@
 
 | Código | Descripción                                                                                                                                         | Usuario                                                        | Desarrollador              |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|----------------------------|
-| RQ04   | Actualizar productos del inventario siendo cantidad el único valor modificable por un empleado y nombre tipo y cantidad como administrador | Administrador(control completo) Empleado (Cantidad Inventario) | Kevin Jeffrey Rojas Angulo |
+| RQ04   | Actualizar productos del inventario siendo cantidad el único valor modificable por un empleado y nombre, tipo y cantidad como administrador | Administrador(control completo) Empleado (Cantidad Inventario) | Kevin Jeffrey Rojas Angulo |
 
 | Código | Descripción                                                                          | Usuario                | Desarrollador              |
 |--------|--------------------------------------------------------------------------------------|------------------------|----------------------------|
