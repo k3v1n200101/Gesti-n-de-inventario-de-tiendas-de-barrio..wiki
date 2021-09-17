@@ -1,55 +1,15 @@
-| Código | Descripción                                                                                                | Usuario                    | Desarrollador              |
-|--------|------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
-| RQ01   | Organizar los elementos del inventario en orden alfabético(A-Z) de tal manera que sea mas fácil su lectura | Administrador Empleado (n) | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                              | Usuario                 | Desarrollador |
-|--------|--------------------------------------------------------------------------|-------------------------|---------------|
-| RQ02   | crear un nuevo elemento en el inventario para su posterior visualización agregando el nombre, tipo de alimento y la cantidad | Administrador, Empleado |  Kevin Jeffrey Rojas Angulo   |
-
-| Código | Descripción                                                                               | Usuario       | Desarrollador              |
-|--------|-------------------------------------------------------------------------------------------|---------------|----------------------------|
-| RQ03   | Eliminar Productos del inventario que desee el administrador y únicamente el administrador | Administrador | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                                                                                                         | Usuario                                                        | Desarrollador              |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|----------------------------|
-| RQ04   | Actualizar productos del inventario siendo cantidad el único valor modificable por un empleado y nombre, tipo y cantidad como administrador | Administrador(control completo) Empleado (Cantidad Inventario) | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                                          | Usuario                | Desarrollador              |
-|--------|--------------------------------------------------------------------------------------|------------------------|----------------------------|
-| RQ05   | Notificar cuando un elemento del inventario tenga 10 o menos existencias en el local | Administrador Empleado | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                       | Usuario                 | Desarrollador              |
-|--------|-------------------------------------------------------------------|-------------------------|----------------------------|
-| RQ06   | Mostrar los elementos del inventario mas vendidos en el trimestre por el que se le hayan descontado mas en el trimestre | Administrador Empleado  | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                                                                                                   | Usuario                 | Desarrollador              |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|----------------------------|
-| RQ07   | Finalizar el día, en caso de finalizar el día, la aplicación debe mostrar un ranking de los productos mas vendidos en orden ascendentes del día  | Administrador Empleado  | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción            | Usuario                 | Desarrollador              |
-|--------|------------------------|-------------------------|----------------------------|
-| RQ08   | Salir de la aplicación | Administrador Empleado  | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                                                             | Usuario       | Desarrollador              |
-|--------|-----------------------------------------------------------------------------------------|---------------|----------------------------|
-| RQ09   | Gestionar roles de la aplicación solo puede existir un administrador y este podrá modificarlos, verlos y eliminarlos según sea el caso  | Administrador | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                      | Usuario       | Desarrollador              |
-|--------|--------------------------------------------------|---------------|----------------------------|
-| RQ10   | Crear un identificador propio para cada elemento y de esta manera poder buscarlo | Administrador | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                                | Usuario       | Desarrollador              |
-|--------|--------------------------------------------|---------------|----------------------------|
-| RQ11   | Guardar el inventario en una base de datos SQL | Administrador | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                  | Usuario                | Desarrollador              |
-|--------|------------------------------|------------------------|----------------------------|
-| RQ12   | Pantalla para iniciar sesión solicitando Usuario y contraseña | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                  | Usuario                | Desarrollador              |
-|--------|------------------------------|------------------------|----------------------------|
-| RQ13   | Mostrar los elementos en el inventario de la tienda, identificador, nombre, tipo y cantidad | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
-
-| Código | Descripción                  | Usuario                | Desarrollador              |
-|--------|------------------------------|------------------------|----------------------------|
-| RQ14   | Contar con una barra de búsqueda en el cual yo pueda digitar el identificador y me muestre nombre, cantidad y tipo | Administrador, Empleados | Kevin Jeffrey Rojas Angulo |
+| Codigo | Descripcion                                                                                                                                        | Usuario                   | Desarrollador              |
+|--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
+| RQ01   | Organizar los elementos del inventario de manera alfabetica (A-Z).                                                                                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ02   | Añadir un nuevo elemento a la lista del inventario agregando su identificador unico, nombre, tipo de elemento y cantidad.                          | Administrador             | Kevin Jeffrey Rojas Angulo |
+| RQ03   | Eliminar elementos del inventario siendo unicamente el administrador el que puede realizar esto.                                                   | Administrador             |                            |
+| RQ04   | Modificar elementos del inventario siendo cantidad el unico elemento modificable por los empleados y Nombre tipo y cantidad para el administrador. | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ05   | Notificar cuando uno o varios elementos del inventario tengan existencias menores a 10 en cantidad .                                               | Administrador Empleado(n) | Kevin Jefrrey Rojas Angulo |
+| RQ06   | Boton para finalizar dia, este boton finalizara el dia mostrando una tabla en donde se vea cual elemento fue el mas vendido por existencias.       | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ07   | Boton para salir de la aplicacion.                                                                                                                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ08   | Usuarios de la aplicacion, solo existira un unico administrador capaz de crear, eliminar y editar usuarios de empleados.                           | Administrador             | Kevin Jeffrey Rojas Angulo |
+| RQ09   | Guardar el inventario en una base de datos tipo SQL.                                                                                               | Administrador             | Kevin Jeffrey Rojas Angulo |
+| RQ10   | Pantalla para iniciar sesion en donde solicite un usuario y una contraseña.                                                                        | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ11   | Mostrar los elementos del inventario en una tabla en donde muestre 4 columnas, Identificador, Nombre, Tipo de elemento y cantidad.                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ12   | Una barra de busqueda la cual al ingresar su identificador muestre el nombre, tipo de elemento y cantidad.                                         | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ13   | Mostrar en una tabla las modificaciones realizadas por cada usuario esta informacion solo la podra ver el administrador.                           | Administrador             | Kevin Jeffrey Rojas Angulo |
