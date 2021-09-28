@@ -1,6 +1,8 @@
 | Código | Descripción                                                                                                                                        | Usuario                   | Desarrollador              |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
-| RQ01   | Organizar los elementos del inventario de manera alfabética (A-Z), para obtener una mejor visualización.                                                                                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ01   | Organizar los elementos del inventario de manera alfabética (A-Z), para obtener una mejor visualización.                                                                                 | Chaparro Villada
+
+Daniel Felipe | Kevin Jeffrey Rojas Angulo |
 | RQ02   | Añadir un nuevo elemento a la lista del inventario agregando su identificador único, nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad.                          | Administrador             | Kevin Jeffrey Rojas Angulo |
 | RQ03   | Eliminar elementos del inventario siendo únicamente el administrador el que puede realizar esto.                                                   | Administrador             |                            |
 | RQ04   | Modificar elementos del inventario siendo cantidad el único elemento modificable por los empleados y Nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad para el administrador. | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
