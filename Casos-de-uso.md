@@ -4,7 +4,7 @@
 | CU02        | Mostrar los elementos: identificador, nombre y cantidad de todos los productos en la base de datos| Alto     |
 | CU03        | Crear elementos nuevos en el inventario                                                          | Alto      |
 | CU04        | Cambiar la cantidad de los elementos en el inventario                                            | Alto      |
-| CU05        | Borrar los elementos en el inventario                                                            | Alto      |
+| CU05        | Borrar un elemento en el inventario                                                              | Alto      |
 | CU06        | Crear elementos nuevos roles de empleado(n)                                                      | Medio     |
 | CU07        | Borrar los Roles de empleado(n)                                                                  | Medio     |
 | CU08        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
@@ -34,13 +34,37 @@
 | Post Condición   | Se mostraran los elementos del inventario de la base de datos |
 
 ### CU03
-
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo                 |
+| Nombre           | Crear elementos en el inventario           |
+| Datos de entrada | Nombre, Cantidad                           |
+| Datos de salida  | un nuevo elemento en el inventario         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo elemento en el inventario |
 
 ### CU04
-
+| Campo            | Información                                           |
+|------------------|-------------------------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo                            |
+| Nombre           | Cambiar la cantidad de los elementos en el inventario |
+| Datos de entrada | Cantidad                                              |
+| Datos de salida  | nueva Cantidad                                        |
+| Actor            | Administrador, Empleado(n)                            |
+| Pre Condición    | N/A                                                   |
+| Post Condición   | Aumentar o Disminuir la cantidad de un elemento        |
 
 ### CU05
-
+| Campo            | Información                           |
+|------------------|---------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo            |
+| Nombre           | Borrar un elemento del inventario     |
+| Datos de entrada | Identificador único del elemento      |
+| Datos de salida  | N/A                                   |
+| Actor            | Administrador                         |
+| Pre Condición    | que el elemento exista                |
+| Post Condición   | Se elimino un elemento del inventario |
 
 ### CU06
 
