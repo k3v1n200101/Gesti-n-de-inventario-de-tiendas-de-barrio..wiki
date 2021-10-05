@@ -16,7 +16,6 @@
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
 | Actor                      | Administrador, empleado(n)                                      |
-| Requerimientos adicionales | N/A                                                             |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
 
