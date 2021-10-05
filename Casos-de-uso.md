@@ -9,7 +9,6 @@
 | CU07        | Borrar los Roles de empleado(n)                                                                  | Medio     |
 | CU08        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | CU09        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
-| CU10        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
 ## Tablas Caso de uso.
 ### CU01
 | Campo                      | Información                                                     |
@@ -67,20 +66,45 @@
 | Post Condición   | Se elimino un elemento del inventario |
 
 ### CU06
-
+| Campo            | Información                           |
+|------------------|---------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo            |
+| Nombre           | Crear nuevos roles empleado           |
+| Datos de entrada | nombre, contraseña                    |
+| Datos de salida  | N/A                                   |
+| Actor            | Administrador                         |
+| Pre Condición    | que el rol no exista                  |
+| Post Condición   | Se ha creado un nuevo rol empleado(n) |
 
 ### CU07
-
+| Campo            | Información                        |
+|------------------|------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo         |
+| Nombre           | Borrar roles empleado              |
+| Datos de entrada | Nombre del rol                     |
+| Datos de salida  | N/A                                |
+| Actor            | Administrador                      |
+| Pre Condición    | que el rol exista                  |
+| Post Condición   | Se ha eliminado un rol empleado(n) |
 
 ### CU08
-
+| Campo            | Información                                                         |
+|------------------|---------------------------------------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo                                          |
+| Nombre           | Mostrar las estadísticas                                            |
+| Datos de entrada | Solicitud(botón)                                                    |
+| Datos de salida  | Tabla de estadísticas                                               |
+| Actor            | Administrador                                                       |
+| Pre Condición    | que se hayan generado disminuciones en la cantidad de los productos |
+| Post Condición   | mostrara un tabla con los elementos que hayan disminuido            |
 
 ### CU09
-
-
-### CU10
-
-
-
-
-
+| Campo            | Información                                                                                       |
+|------------------|---------------------------------------------------------------------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo                                                                        |
+| Nombre           | Advertir cuando las existencias sean menores a 10                                                 |
+| Datos de entrada | N/A                                                                                               |
+| Datos de salida  | advertencia de cuando los elementos sean escasos                                                  |
+| Actor            | Administrador, empleado                                                                           |
+| Pre Condición    | que algún o algunos elementos sean escasos                                                        |
+| Post Condición   | se enviara un mensaje de advertencia mostrando el nombre de los elementos con cantidad menor a 10 |
