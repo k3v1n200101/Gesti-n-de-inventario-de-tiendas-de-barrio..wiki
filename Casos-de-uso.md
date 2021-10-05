@@ -1,7 +1,7 @@
 ## Casos de uso
 | Caso de uso | Descripción                                                                                      | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
-| CU01        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
+| [CU01]      | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
 | CU02        | Mostrar los elementos identificador nombre y cantidad de todos los productos en la base de datos | Alto      |
 | CU03        | Gestionar las acciones del administrador en la ventana principal del aplicativo                  | Alto      |
 | CU04        | Gestionar las acciones de el empleado(n) en la ventana principal del aplicativo                  | Bajo      |
