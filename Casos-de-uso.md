@@ -1,4 +1,3 @@
-##Casos de uso
 | Caso de uso | Descripción                                                                                      | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | CU01        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
