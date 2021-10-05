@@ -1,6 +1,6 @@
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
-| CU01        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
+| [CU01](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu01)        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
 | CU02        | Mostrar los elementos: identificador, nombre y cantidad de todos los productos en la base de datos| Alto     |
 | CU03        | Crear elementos nuevos en el inventario                                                          | Alto      |
 | CU04        | Cambiar la cantidad de los elementos en el inventario                                            | Alto      |
