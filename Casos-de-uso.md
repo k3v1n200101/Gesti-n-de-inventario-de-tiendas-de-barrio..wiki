@@ -7,4 +7,15 @@
 | CU05        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | CU06        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
 | CU07        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
-## Tablas Caso de uso
+## Tablas Caso de uso.
+### CU01
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Kevin Jeffrey Rojas Angulo                                      |
+| Nombre                     | Validar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Administrador, empleado(n)                                      |
+| Requerimientos adicionales | N/A                                                             |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
