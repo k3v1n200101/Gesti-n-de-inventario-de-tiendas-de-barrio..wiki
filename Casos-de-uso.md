@@ -19,3 +19,20 @@
 | Requerimientos adicionales | N/A                                                             |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+### CU02
+
+
+### CU03
+
+
+### CU04
+
+
+### CU05
+
+
+### CU06
+
+
+### CU07
