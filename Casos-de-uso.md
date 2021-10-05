@@ -1,4 +1,4 @@
-## Casos de uso
+##Casos de uso
 | Caso de uso | Descripción                                                                                      | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | CU01        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
@@ -7,3 +7,4 @@
 | CU04        | Gestionar las acciones de el empleado(n) en la ventana principal del aplicativo                  | Bajo      |
 | CU05        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | CU06        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
+| CU07        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
