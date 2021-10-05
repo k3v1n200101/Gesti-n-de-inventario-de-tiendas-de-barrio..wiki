@@ -5,7 +5,7 @@
 | CU03        | Crear elementos nuevos en el inventario                                                          | Alto      |
 | CU04        | Cambiar la cantidad de los elementos en el inventario                                            | Alto      |
 | CU05        | Borrar un elemento en el inventario                                                              | Alto      |
-| CU06        | Crear elementos nuevos roles de empleado(n)                                                      | Medio     |
+| CU06        | Crear nuevos roles de empleado(n)                                                                | Medio     |
 | CU07        | Borrar los Roles de empleado(n)                                                                  | Medio     |
 | CU08        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | CU09        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
