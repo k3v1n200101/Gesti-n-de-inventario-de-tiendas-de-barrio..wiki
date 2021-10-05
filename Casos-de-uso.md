@@ -2,11 +2,14 @@
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | CU01        | Validar los usuarios ingresados por medio del inicio de sesión                                   | Media     |
 | CU02        | Mostrar los elementos: identificador, nombre y cantidad de todos los productos en la base de datos | Alto      |
-| CU03        | Gestionar las acciones del administrador en la ventana principal del aplicativo                  | Alto      |
-| CU04        | Gestionar las acciones de el empleado(n) en la ventana principal del aplicativo                  | Bajo      |
-| CU05        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
-| CU06        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
-| CU07        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
+| CU03        | Crear elementos nuevos en el inventario                                                          | Alto      |
+| CU04        | Cambiar la cantidad de los elementos en el inventario                                            | Bajo      |
+| CU05        | Borrar los elementos en el inventario                                                            | Medio     |
+| CU06        | Crear elementos nuevos roles de empleado(n)                                                      | Alto      |
+| CU07        | Borrar los Roles de empleado(n)                                                                  | Medio     |
+| CU08        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
+| CU09        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
+| CU10        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
 ## Tablas Caso de uso.
 ### CU01
 | Campo                      | Información                                                     |
@@ -43,3 +46,17 @@
 
 
 ### CU07
+
+
+### CU08
+
+
+### CU09
+
+
+### CU10
+
+
+
+
+
