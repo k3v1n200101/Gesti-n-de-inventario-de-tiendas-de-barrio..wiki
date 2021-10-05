@@ -20,7 +20,15 @@
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
 
 ### CU02
-
+| Campo            | Información                                                   |
+|------------------|---------------------------------------------------------------|
+| Autor            | Kevin Jeffrey Rojas Angulo                                    |
+| Nombre           | Mostrar elementos del inventario                              |
+| Datos de entrada | N/A                                                           |
+| Datos de salida  | Tabla con Identificador Nombre y cantidad de los productos    |
+| Actor            | N/A                                                           |
+| Pre Condición    | Que los elementos estén cargados en la base de datos          |
+| Post Condición   | Se mostraran los elementos del inventario de la base de datos |
 
 ### CU03
 
