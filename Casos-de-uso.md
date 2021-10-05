@@ -7,3 +7,4 @@
 | CU05        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | CU06        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
 | CU07        | Gestionar elementos del Inventario como un CRUD                                                  | Alto      |
+## Tablas Caso de uso
