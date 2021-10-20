@@ -1,3 +1,4 @@
+## Requerimientos
 | Código | Descripción                                                                                                                                        | Usuario                   | Desarrollador              |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
 | RQ01   | Organizar los elementos del inventario de manera alfabética (A-Z), para obtener una mejor visualización.                                                                                 | Chaparro Villada Daniel Felipe | Kevin Jeffrey Rojas Angulo |
