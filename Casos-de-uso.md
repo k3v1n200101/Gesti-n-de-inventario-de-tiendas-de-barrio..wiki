@@ -10,7 +10,7 @@
 | [CU08](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu08)        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | [CU09](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
 ## Diagrama
-https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./issues/3#issue-1030862723
+![Diagrama de casos de uso drawio (1)](https://user-images.githubusercontent.com/86480396/138127489-d6eeb978-a764-4da2-a890-8f2c014a81f7.png)
 ## Tablas Caso de uso.
 ### CU01
 | Campo                      | Información                                                     |
