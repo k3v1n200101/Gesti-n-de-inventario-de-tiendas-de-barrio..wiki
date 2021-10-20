@@ -11,3 +11,6 @@
 | RQ09   | Mostrar los elementos del inventario en una tabla en donde muestre 4 columnas, Identificador, Nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad.                 | Chaparro Villada Daniel Felipe | Kevin Jeffrey Rojas Angulo |
 | RQ10   | Una barra de búsqueda en donde se pueda ingresar un valor, sea cantidad, nombre, o id y muestre en la tabla los resultados encontrados.| Chaparro Villada Daniel Felipe | Kevin Jeffrey Rojas Angulo |
 | RQ11   | Mostrar en una tabla las modificaciones realizadas por cada usuario empleado(n) en donde muestre el cambio de cantidad del producto en cuestión y en la hora realizado, solo el administrador podrá acceder a esta información mediante un botón| Chaparro Villada Daniel Felipe             | Kevin Jeffrey Rojas Angulo |
+
+## Firma
+[Gestión de inventario de tiendas de barrio requerimientos.pdf](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./files/7247902/Gestion.de.inventario.de.tiendas.de.barrio.requerimientos.pdf)
