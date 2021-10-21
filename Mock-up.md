@@ -17,7 +17,7 @@
 ### Botón Eliminar Personal
 ![imagen_2021-10-20_111222](https://user-images.githubusercontent.com/86480396/138130805-292acaa0-d7e2-4a51-a1d1-ad700fae26f7.png)
 ### Botón Actualizar Personal
-![imagen_2021-10-20_111315](https://user-images.githubusercontent.com/86480396/138130954-11293f12-174f-4cc1-985b-3e4af8b64f5e.png)
+![imagen_2021-10-21_182104](https://user-images.githubusercontent.com/86480396/138369792-f5340224-bc53-4f96-81d9-8ad0f18fc1c8.png)
 ## Apartado Empleado
 ![imagen_2021-10-20_111445](https://user-images.githubusercontent.com/86480396/138131196-46320178-dc05-4711-8fc1-128251d85ad0.png)
 ## Cambio de cantidad inventario
