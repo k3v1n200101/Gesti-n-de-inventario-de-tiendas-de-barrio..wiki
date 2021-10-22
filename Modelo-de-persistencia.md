@@ -3,6 +3,6 @@
 # Definición
 |                      |          Elementos          |
 |:--------------------:|:---------------------------:|
-|        tablas        | Tienda, Productos, Personal |
-| Tipo de persistencia |        base de datos        |
-|         Motor        |          PostgreSQL         |
+|        **tablas **       | Tienda, Productos, Personal |
+| **Tipo de persistencia** |        base de datos        |
+|         **Motor  **      |          PostgreSQL         |
