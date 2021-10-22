@@ -1,1 +1,1 @@
-autor: Kevin Jeffrey Rojas Angulo
+Kevin Jeffrey Rojas Angulo
