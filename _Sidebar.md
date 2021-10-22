@@ -1,4 +1,4 @@
-## Gestion de inventario
+## Gestión de inventario para tiendas de barrio
 
 * [Inicio](Home)
 #### Análisis 
