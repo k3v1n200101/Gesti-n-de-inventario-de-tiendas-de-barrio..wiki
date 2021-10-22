@@ -1,4 +1,4 @@
-## Proyecto Venta Jugadores
+## Gestion de inventario
 
 * [Inicio](Home)
 #### Análisis 
