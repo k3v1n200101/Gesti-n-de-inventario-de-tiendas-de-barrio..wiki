@@ -10,7 +10,7 @@
 * [Modelo Conceptual](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_De_Clases)
 * [Plan de pruebas](Plan_De_Pruebas)
-* [Modelo persistencia](Modelo_Persistencia)
+* [Modelo persistencia](Modelo_persistencia)
 * [Mapa de navegación](Mapa_De_Navegación)
 
 #### Construcción
