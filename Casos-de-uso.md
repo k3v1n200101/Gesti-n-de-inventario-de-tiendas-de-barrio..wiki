@@ -110,3 +110,5 @@
 | Actor            | Administrador, empleado                                                                           |
 | Pre Condición    | que algún o algunos elementos sean escasos                                                        |
 | Post Condición   | se enviara un mensaje de advertencia mostrando el nombre de los elementos con cantidad menor a 10 |
+
+autor: Kevin Jeffrey Rojas Angulo
