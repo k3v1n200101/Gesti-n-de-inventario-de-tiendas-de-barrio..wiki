@@ -1,0 +1,2 @@
+## Firma
+[Gestión de inventario de tiendas de barrio requerimientos.pdf](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./files/7247902/Gestion.de.inventario.de.tiendas.de.barrio.requerimientos.pdf)
