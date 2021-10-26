@@ -7,6 +7,7 @@
 * [Requerimientos](Requerimientos)
 
 #### Diseño
+* [Modelo Conceptual](Mockup)
 * [Modelo Conceptual](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_De_Clases)
 * [Plan de pruebas](Plan_De_Pruebas)
