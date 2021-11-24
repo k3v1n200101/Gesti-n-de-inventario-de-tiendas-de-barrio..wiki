@@ -24,3 +24,11 @@ Prueba Finalizada:
 Inicio de Pruebas
 
 ![imagen_2021-11-23_222145](https://user-images.githubusercontent.com/86480396/143169106-2cece445-962b-44b2-9f38-781ec28964f1.png)
+
+Métodos a probar:
+
+![image](https://user-images.githubusercontent.com/86480396/143169731-65450462-dea6-45bd-a05c-7c31727731dd.png)
+
+Prueba finalizada:
+
+![image](https://user-images.githubusercontent.com/86480396/143169800-7155a8ee-3987-4cfa-9a1b-1a84b35240be.png)
