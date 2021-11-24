@@ -5,4 +5,11 @@ Se implementa JUnit4 para hacer las pruebas unitarias con ayuda de la IDE Intell
 
 -Enlistar datos , enlista los datos que provienen de la tabla cat001usuario en donde se encuentran alojados los usuarios en la base de datos
 
-[Pruebas unitaria1.pdf](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./files/7585787/Pruebas.unitaria1.pdf)
+### PRUEBAS PRODUCTODAO
+inicio de pruebas
+![image](https://user-images.githubusercontent.com/86480396/143164452-1010e9a6-6d2f-479e-bf50-39f43d8c0488.png)
+Métodos a probar:
+![image](https://user-images.githubusercontent.com/86480396/143168846-8c640132-390e-4d8e-9f60-f25f6ca4da00.png)
+Prueba Finalizada:
+![image](https://user-images.githubusercontent.com/86480396/143168887-ef1f0efd-9313-4291-a984-36d4d8d16f91.png)
+### PRUEBAS USUARIO DAO
