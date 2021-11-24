@@ -9,7 +9,8 @@ Se implementa JUnit4 para hacer las pruebas unitarias con ayuda de la IDE Intell
 
 inicio de pruebas
 
-![image](https://user-images.githubusercontent.com/86480396/143164452-1010e9a6-6d2f-479e-bf50-39f43d8c0488.png)
+![image](https://user-images.githubusercontent.com/86480396/143169287-e29fe431-8f5e-4b68-88d3-7fa0a741145a.png)
+
 
 Métodos a probar:
 
