@@ -5,6 +5,5 @@ Programa para llevar el inventario de una tienda de productos varios, en donde s
 |:--------------:|:-------------:|
 |       JDK      |       16      |
 | IDE desarrollo | Intellij Idea |
-|    Servidor    | Jboss wildfly |
 
 
